@@ -43,18 +43,5 @@ my_chatbot/
 
 ```bash
 uv run pytest
-```
 
-## Roadmap (Not Yet Available)
-
-```bash
-spawn add rag
-spawn add tools
-spawn add vector-db
-spawn add memory
-spawn add mcp
-spawn add voice
-spawn add web-ui
-spawn add streaming
-spawn add observability
 ```
